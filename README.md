@@ -1,8 +1,8 @@
-# Kirols Launcher
+# Kiro Launcher
 
-Este repositorio alimenta el **Kirols Launcher**, el launcher para la comunidad de ElKiroLS.
+Este repositorio alimenta el **Kiro Launcher**, el launcher para la comunidad de ElKiroLS.
 
-- **Descargar el launcher:** [KirolsLauncher-win-Setup.exe](https://github.com/SO-Jurgen/kirols-launcher/releases/latest/download/KirolsLauncher-win-Setup.exe) (de la [última versión](https://github.com/SO-Jurgen/kirols-launcher/releases/latest)). Se instala una vez y después se actualiza solo.
+- **Descargar el launcher:** [KiroLauncher-Setup.exe](https://github.com/SO-Jurgen/kirols-launcher/releases/latest/download/KiroLauncher-Setup.exe) (de la [última versión](https://github.com/SO-Jurgen/kirols-launcher/releases/latest)). Se instala una vez y después se actualiza solo.
 - **Perfiles:** `perfiles.json` y sus archivos. Cada launcher los lee al abrirse, así que lo que cambies aquí les llega a todos sin instalar nada.
 
 ## Cómo editar los perfiles
