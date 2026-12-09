@@ -14,12 +14,12 @@ Todo está en `perfiles.json`. Cada perfil va entre `{ }` dentro de `"perfiles"`
   "id": "ageofanarchy",
   "nombre": "Age of Anarchy",
   "tipo": "Servidor anárquico",
-  "titulo": "LA ANARQUÍA\nESTÁ POR COMENZAR",
+  "titulo": "AGE OF ANARCHY",
   "descripcion": "Alianzas, imperios y traiciones.",
-  "color": "#FF5A1F",
+  "color": "#7B5CF5",
   "logo": "ageofanarchy/logo.png",
-  "banner": "ageofanarchy/banner.jpg",
-  "fondo": "ageofanarchy/backdrop.jpg",
+  "banner": "fondos/noche.jpg",
+  "fondo": "fondos/noche.jpg",
   "minecraft": "26.4",
   "servidor": "play.ejemplo.net",
   "proximamente": false,
@@ -33,13 +33,14 @@ Todo está en `perfiles.json`. Cada perfil va entre `{ }` dentro de `"perfiles"`
 | Campo | Qué es |
 |---|---|
 | `id` | Nombre interno, único: minúsculas, números, `-` y `_`. |
-| `nombre`, `tipo` | Lo que se ve arriba del título («AGE OF ANARCHY · SERVIDOR ANÁRQUICO»). |
-| `titulo` | El texto grande de la portada; `\n` es un salto de línea. |
+| `nombre` | El nombre del perfil (en avisos y en la barra lateral). |
+| `tipo` | Lo que se ve encima del título, junto a la versión («SERVIDOR ANÁRQUICO · MINECRAFT 26.4»). |
+| `titulo` | El título grande de la portada, en una línea (si es muy largo, se encoge). Sin este campo, el nombre en mayúsculas. |
 | `descripcion` | El párrafo de debajo. |
-| `color` | El color del botón JUGAR y los detalles, como `#FF5A1F`. |
+| `color` | El color del botón JUGAR y los detalles, como `#7B5CF5` (el violeta de Kirols). Con un color oscuro, el texto de JUGAR sale blanco. |
 | `logo` | Icono cuadrado de la barra lateral. |
-| `banner` | Imagen grande de la portada: el logo del evento a la derecha, la izquierda libre para el texto. |
-| `fondo` | La misma imagen difuminada, detrás de las demás páginas. |
+| `banner` | El fondo de la portada, detrás del título (la izquierda se oscurece un poco para que se lea). `fondos/noche.jpg` es el de la página de ElKiroLS. |
+| `fondo` | La imagen difuminada detrás de las demás páginas. |
 | `minecraft` | La versión del juego. |
 | `servidor` | IP (o IP:puerto): JUGAR entra directo al servidor. `null` para abrir el menú. |
 | `proximamente` | `true` muestra el perfil pero no deja jugar todavía. |

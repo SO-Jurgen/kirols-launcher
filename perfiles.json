@@ -4,12 +4,12 @@
       "id": "ageofanarchy",
       "nombre": "Age of Anarchy",
       "tipo": "Servidor anárquico",
-      "titulo": "LA ANARQUÍA\nESTÁ POR COMENZAR",
+      "titulo": "AGE OF ANARCHY",
       "descripcion": "Alianzas, imperios y traiciones. Aquí no hay reglas: el mayor peligro serán los propios jugadores.",
-      "color": "#FF5A1F",
+      "color": "#7B5CF5",
       "logo": "ageofanarchy/logo.png",
-      "banner": "ageofanarchy/banner.jpg",
-      "fondo": "ageofanarchy/backdrop.jpg",
+      "banner": "fondos/noche.jpg",
+      "fondo": "fondos/noche.jpg",
       "minecraft": "26.4",
       "servidor": null,
       "proximamente": false,
@@ -29,14 +29,6 @@
     }
   ],
   "archivos": {
-    "ageofanarchy/backdrop.jpg": {
-      "sha1": "fe752060be8c3bfb2e3e8f32b25c08d596311ab2",
-      "tamano": 6134
-    },
-    "ageofanarchy/banner.jpg": {
-      "sha1": "2ef285bc3607899fd945b0890d33fa8e3df7ee19",
-      "tamano": 226905
-    },
     "ageofanarchy/logo.png": {
       "sha1": "53874078e9da59dd826d56c19904f9707c60a05c",
       "tamano": 108438
@@ -52,6 +44,10 @@
     "archivos/optimummanifold-0.6.0+mc26.4.jar": {
       "sha1": "23552e334ec1c144544626339bcaea9c32b7fb7a",
       "tamano": 44469
+    },
+    "fondos/noche.jpg": {
+      "sha1": "0dfcbb49e95509f46beec4b710a2d50138472f83",
+      "tamano": 6966
     },
     "https://cdn.modrinth.com/data/9eGKb6K1/versions/w85ffdYQ/voicechat-fabric-2.6.27%2B26.4.jar": {
       "sha1": "dc343fc7593ed3b4fdaa42a8372b36aff5d324df",
