@@ -65,7 +65,7 @@ Revisa `perfiles.json` (y avisa con un mensaje claro si algo está mal), calcula
 Una versión nueva del launcher (código, diseño…) se publica con:
 
 ```powershell
-$env:GITHUB_TOKEN = "..."; python -I tools/github/publicar.py launcher
+python -I tools/github/publicar.py launcher
 ```
 
 Cada launcher instalado la baja al abrirse: solo los archivos que cambiaron, normalmente unos cientos de KB.
