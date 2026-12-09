@@ -1,0 +1,77 @@
+{
+  "perfiles": [
+    {
+      "id": "ageofanarchy",
+      "nombre": "Age of Anarchy",
+      "tipo": "Servidor anárquico",
+      "titulo": "LA ANARQUÍA\nESTÁ POR COMENZAR",
+      "descripcion": "Alianzas, imperios y traiciones. Aquí no hay reglas: el mayor peligro serán los propios jugadores.",
+      "color": "#FF5A1F",
+      "logo": "ageofanarchy/logo.png",
+      "banner": "ageofanarchy/banner.jpg",
+      "fondo": "ageofanarchy/backdrop.jpg",
+      "minecraft": "26.4",
+      "servidor": null,
+      "proximamente": false,
+      "fabric": "0.20.1",
+      "mods": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar",
+        "https://cdn.modrinth.com/data/9eGKb6K1/versions/w85ffdYQ/voicechat-fabric-2.6.27%2B26.4.jar",
+        "archivos/optimummanifold-0.6.0+mc26.4.jar"
+      ],
+      "packs": [
+        "archivos/Kirols - Pantalla de carga.zip"
+      ],
+      "opciones": "archivos/default-options.txt"
+    }
+  ],
+  "archivos": {
+    "ageofanarchy/backdrop.jpg": {
+      "sha1": "fe752060be8c3bfb2e3e8f32b25c08d596311ab2",
+      "tamano": 6134
+    },
+    "ageofanarchy/banner.jpg": {
+      "sha1": "2ef285bc3607899fd945b0890d33fa8e3df7ee19",
+      "tamano": 226905
+    },
+    "ageofanarchy/logo.png": {
+      "sha1": "53874078e9da59dd826d56c19904f9707c60a05c",
+      "tamano": 108438
+    },
+    "archivos/Kirols - Pantalla de carga.zip": {
+      "sha1": "817febce1fb84cd04e42960b4205ff9f04637797",
+      "tamano": 1475423
+    },
+    "archivos/default-options.txt": {
+      "sha1": "02ce482823f8e74f9d2af4a4ebaac7f60b57e1c5",
+      "tamano": 5504
+    },
+    "archivos/optimummanifold-0.6.0+mc26.4.jar": {
+      "sha1": "23552e334ec1c144544626339bcaea9c32b7fb7a",
+      "tamano": 44469
+    },
+    "https://cdn.modrinth.com/data/9eGKb6K1/versions/w85ffdYQ/voicechat-fabric-2.6.27%2B26.4.jar": {
+      "sha1": "dc343fc7593ed3b4fdaa42a8372b36aff5d324df",
+      "tamano": 5642201
+    },
+    "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar": {
+      "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
+      "tamano": 2228088
+    },
+    "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar": {
+      "sha1": "5c71382973f91119f954e1cfffbf767e256a2e09",
+      "tamano": 189539
+    },
+    "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar": {
+      "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577",
+      "tamano": 1838438
+    },
+    "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar": {
+      "sha1": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
+      "tamano": 922379
+    }
+  }
+}
