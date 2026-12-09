@@ -1,0 +1,2 @@
+# The launcher checks every file against the SHA-1 in perfiles.json: Git must serve them byte for byte.
+* -text
