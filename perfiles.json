@@ -10,17 +10,18 @@
       "logo": "ageofanarchy/logo.png",
       "banner": "fondos/noche.jpg",
       "fondo": "fondos/noche.jpg",
-      "minecraft": "26.4",
-      "servidor": null,
+      "minecraft": "26.3",
+      "servidor": "104.129.132.121:25580",
       "proximamente": false,
       "fabric": "0.20.1",
       "mods": [
-        "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
-        "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
-        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
-        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar",
-        "https://cdn.modrinth.com/data/9eGKb6K1/versions/w85ffdYQ/voicechat-fabric-2.6.27%2B26.4.jar",
-        "archivos/optimummanifold-0.6.0+mc26.4.jar"
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+        "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar",
+        "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar",
+        "archivos/optimummanifold-0.6.0+mc26.3.jar",
+        "archivos/kirols-servidor-1.0.0+mc26.3.jar"
       ],
       "packs": [
         "archivos/Kirols - Pantalla de carga.zip"
@@ -41,33 +42,37 @@
       "sha1": "02ce482823f8e74f9d2af4a4ebaac7f60b57e1c5",
       "tamano": 5504
     },
-    "archivos/optimummanifold-0.6.0+mc26.4.jar": {
-      "sha1": "23552e334ec1c144544626339bcaea9c32b7fb7a",
-      "tamano": 44469
+    "archivos/kirols-servidor-1.0.0+mc26.3.jar": {
+      "sha1": "604705a8e3c359cbb68564b29c766e07d5001255",
+      "tamano": 351410
+    },
+    "archivos/optimummanifold-0.6.0+mc26.3.jar": {
+      "sha1": "3f0d9a68751ba1f9b22f1cb951537d1f25801917",
+      "tamano": 44628
     },
     "fondos/noche.jpg": {
       "sha1": "0dfcbb49e95509f46beec4b710a2d50138472f83",
       "tamano": 6966
     },
-    "https://cdn.modrinth.com/data/9eGKb6K1/versions/w85ffdYQ/voicechat-fabric-2.6.27%2B26.4.jar": {
-      "sha1": "dc343fc7593ed3b4fdaa42a8372b36aff5d324df",
-      "tamano": 5642201
+    "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar": {
+      "sha1": "23442735927fe3839650196c0656eb82b0322d87",
+      "tamano": 5611159
     },
-    "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar": {
-      "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
-      "tamano": 2228088
+    "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar": {
+      "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72",
+      "tamano": 1918734
     },
-    "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar": {
-      "sha1": "5c71382973f91119f954e1cfffbf767e256a2e09",
-      "tamano": 189539
+    "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar": {
+      "sha1": "dd0536ac827ea64e78748551a753f20a390d214c",
+      "tamano": 189665
     },
-    "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar": {
-      "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577",
-      "tamano": 1838438
+    "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar": {
+      "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
+      "tamano": 1830910
     },
-    "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar": {
-      "sha1": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
-      "tamano": 922379
+    "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar": {
+      "sha1": "c76412bbfb645652ca53e5d44c9419b431f18cd0",
+      "tamano": 924614
     }
   }
 }
